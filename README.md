@@ -1,14 +1,36 @@
-# Leet-Journey
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# 🚀 LeetCode Journey
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0001-two-sum](https://github.com/Thushar7/Leet-Journey/tree/master/0001-two-sum) |
-## Hash Table
-|  |
-| ------- |
-| [0001-two-sum](https://github.com/Thushar7/Leet-Journey/tree/master/0001-two-sum) |
-<!---LeetCode Topics End-->
+Welcome to my LeetCode repository! This repository contains my Java solutions to LeetCode problems, solved as part of my journey to strengthen Data Structures, Algorithms, and Software Engineering fundamentals.
+
+## 💻 Language
+- Java
+
+## 📚 Topics
+- Arrays & Strings
+- Hash Maps & Hash Sets
+- Linked Lists
+- Stacks & Queues
+- Trees & Graphs
+- Binary Search
+- Sliding Window
+- Two Pointers
+- Recursion & Backtracking
+- Dynamic Programming
+- Greedy Algorithms
+
+## 🎯 Objectives
+- Master common coding interview patterns
+- Improve problem-solving skills
+- Write clean and optimized code
+- Prepare for Software Engineering interviews
+
+## 🛠️ Tools
+- Java
+- Git
+- GitHub
+- LeetHub
+
+## 🔗 LeetCode Profile
+https://leetcode.com/thushars070/
+
+⭐ Continuously updated through LeetHub.
