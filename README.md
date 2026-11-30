@@ -52,6 +52,7 @@ https://leetcode.com/thushars070/
 | [0035-search-insert-position](https://github.com/Thushar7/Leet-Journey/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Thushar7/Leet-Journey/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/Thushar7/Leet-Journey/tree/master/0283-move-zeroes) |
 ## String
 |  |
 | ------- |
@@ -75,6 +76,7 @@ https://leetcode.com/thushars070/
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Thushar7/Leet-Journey/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/Thushar7/Leet-Journey/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
