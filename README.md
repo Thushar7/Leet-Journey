@@ -42,6 +42,7 @@ https://leetcode.com/thushars070/
 | ------- |
 | [0009-palindrome-number](https://github.com/Thushar7/Leet-Journey/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Thushar7/Leet-Journey/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/Thushar7/Leet-Journey/tree/master/0231-power-of-two) |
 ## Array
 |  |
 | ------- |
@@ -94,4 +95,12 @@ https://leetcode.com/thushars070/
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Thushar7/Leet-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Thushar7/Leet-Journey/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/Thushar7/Leet-Journey/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
