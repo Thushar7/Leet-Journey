@@ -103,4 +103,8 @@ https://leetcode.com/thushars070/
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Thushar7/Leet-Journey/tree/master/0231-power-of-two) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/Thushar7/Leet-Journey/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
