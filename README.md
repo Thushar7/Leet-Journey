@@ -55,6 +55,7 @@ https://leetcode.com/thushars070/
 | [0088-merge-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Thushar7/Leet-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0283-move-zeroes](https://github.com/Thushar7/Leet-Journey/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
 |  |
 | ------- |
@@ -79,18 +80,22 @@ https://leetcode.com/thushars070/
 | [0027-remove-element](https://github.com/Thushar7/Leet-Journey/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Thushar7/Leet-Journey/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Thushar7/Leet-Journey/tree/master/0001-two-sum) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0088-merge-sorted-array) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Thushar7/Leet-Journey/tree/master/0035-search-insert-position) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
