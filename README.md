@@ -107,9 +107,14 @@ https://leetcode.com/thushars070/
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Thushar7/Leet-Journey/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Thushar7/Leet-Journey/tree/master/0231-power-of-two) |
 ## Database
 |  |
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/Thushar7/Leet-Journey/tree/master/0196-delete-duplicate-emails) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Thushar7/Leet-Journey/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
