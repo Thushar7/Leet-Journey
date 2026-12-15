@@ -61,6 +61,7 @@ https://leetcode.com/thushars070/
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Thushar7/Leet-Journey/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Thushar7/Leet-Journey/tree/master/0020-valid-parentheses) |
+| [0392-is-subsequence](https://github.com/Thushar7/Leet-Journey/tree/master/0392-is-subsequence) |
 ## Trie
 |  |
 | ------- |
@@ -81,6 +82,7 @@ https://leetcode.com/thushars070/
 | [0088-merge-sorted-array](https://github.com/Thushar7/Leet-Journey/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Thushar7/Leet-Journey/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/Thushar7/Leet-Journey/tree/master/0392-is-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,6 +102,7 @@ https://leetcode.com/thushars070/
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Thushar7/Leet-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/Thushar7/Leet-Journey/tree/master/0392-is-subsequence) |
 ## Bit Manipulation
 |  |
 | ------- |
