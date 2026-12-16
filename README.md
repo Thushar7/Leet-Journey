@@ -62,6 +62,7 @@ https://leetcode.com/thushars070/
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Thushar7/Leet-Journey/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Thushar7/Leet-Journey/tree/master/0020-valid-parentheses) |
+| [0205-isomorphic-strings](https://github.com/Thushar7/Leet-Journey/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/Thushar7/Leet-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Thushar7/Leet-Journey/tree/master/0392-is-subsequence) |
 ## Trie
@@ -89,6 +90,7 @@ https://leetcode.com/thushars070/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Thushar7/Leet-Journey/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/Thushar7/Leet-Journey/tree/master/0205-isomorphic-strings) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Thushar7/Leet-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Thushar7/Leet-Journey/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
