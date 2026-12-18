@@ -66,6 +66,7 @@ https://leetcode.com/thushars070/
 | [0205-isomorphic-strings](https://github.com/Thushar7/Leet-Journey/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/Thushar7/Leet-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Thushar7/Leet-Journey/tree/master/0392-is-subsequence) |
+| [0796-rotate-string](https://github.com/Thushar7/Leet-Journey/tree/master/0796-rotate-string) |
 ## Trie
 |  |
 | ------- |
@@ -140,4 +141,8 @@ https://leetcode.com/thushars070/
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Thushar7/Leet-Journey/tree/master/0387-first-unique-character-in-a-string) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Thushar7/Leet-Journey/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
